@@ -3,7 +3,7 @@
 A lightweight, reproducible evaluation harness for **AI & Analytics** teams—benchmarking **result accuracy**, **SQL execution success**, **latency**, and **token usage** across models and prompting strategies (*raw schema* vs. *semantic layer*).
 
 <!-- > 📺 **Watch the Walkthrough:** [YouTube Channel](https://www.youtube.com/@telexhere)  -->
-> 📝 **Portal:** [telex.here](https://telex.here)
+> 📝 **Portal:** [telex.here](https://telex.here/articles/ai-eval-and-benchmark-harness-guide)
 
 ---
 
